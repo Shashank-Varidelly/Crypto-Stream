@@ -1,4 +1,4 @@
-# Distributed Data Pipeline and Analytics
+# Crypto-Stream
 
 Real-time cryptocurrency streaming pipeline — CoinGecko prices → Kafka → PostgreSQL → online anomaly detection → live dashboard.
 
